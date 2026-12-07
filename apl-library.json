@@ -1,0 +1,20 @@
+{
+  "name": "ttp_templates",
+  "package": "ttp_templates",
+  "version": "1.0.0",
+  "title": "مكتبة ttp_templates — مكتبة ttp_templates للغة APL للغة APL",
+  "description": "مكتبة ttp_templates للغة APL. كلمات عربية للغة APL تلف حزمة ttp_templates.",
+  "entry": "ttp_templates_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ttp_templates"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ttp_templates"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ttp_templates"
+}
